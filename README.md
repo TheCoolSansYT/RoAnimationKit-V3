@@ -24,7 +24,7 @@ Whether you're developing an adventure game, roleplay experience, simulator, or 
 
 📦 Compatibility
 
-- Roblox Studio
+- Claude Code
 - R6 Characters
 - R15 Characters
 
